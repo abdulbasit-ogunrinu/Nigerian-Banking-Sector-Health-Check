@@ -6,7 +6,7 @@
 
 **Coverage:** FSI to 2026 Q2 · monthly credit and policy to Sep 2026 · annual data to 2025 · compiled 27 Nov 2026.
 
-[Open dashboard](outputs/dashboard.html) · [Full analytical report](outputs/report.md) · [Sources and definitions](data/raw/sources.md)
+[Live dashboard](https://abdulbasit-ogunrinu.github.io/Nigerian-Banking-Sector-Health-Check/) · [Open local dashboard](outputs/dashboard.html) · [Full analytical report](outputs/report.md) · [Sources and definitions](data/raw/sources.md)
 
 ---
 
@@ -112,6 +112,7 @@ The equal-weighted, direction-adjusted index puts 2025 at 48.5 (Fragile), down f
 | Path | Contents |
 |---|---|
 | `outputs/dashboard.html` | Self-contained HTML dashboard; all charts embedded as base64 |
+| `index.html` | GitHub Pages entry point; regenerated with the dashboard |
 | `outputs/report.md` | Full analytical write-up with tables and detailed interpretation |
 | `outputs/figures/*.png` | Seven Matplotlib charts shown above |
 | `outputs/tables/*.csv`, `key_facts.json` | Scorecard, period comparison, correlations, event windows, heatmap data, composite index |

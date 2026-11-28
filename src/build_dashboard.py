@@ -2,6 +2,7 @@
 
 Embeds every chart as a base64 data URI so the file can be shared without the
 figures folder. Reads outputs/tables/*.csv|json and outputs/figures/*.png.
+Writes both outputs/dashboard.html and the GitHub Pages entry point index.html.
 """
 
 import base64
@@ -10,7 +11,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from config import FIGURES, OUTPUTS, TABLES
+from config import BASE, FIGURES, OUTPUTS, TABLES
 
 FIG_ORDER = [
     ("01_ratio_dashboard.png", "Capital, liquidity and asset quality"),
@@ -346,6 +347,10 @@ def build() -> Path:
     out = OUTPUTS / "dashboard.html"
     out.write_text(html, encoding="utf-8")
     print("wrote", out, f"({out.stat().st_size/1e6:.2f} MB)")
+
+    index = BASE / "index.html"
+    index.write_text(html, encoding="utf-8")
+    print("wrote", index, f"({index.stat().st_size/1e6:.2f} MB)")
     return out
 
 
