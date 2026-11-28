@@ -1,0 +1,19 @@
+{
+  "car_latest": 13.15,
+  "car_latest_period": "2026-Q2",
+  "car_2024": 15.25,
+  "liquidity_latest": 65.43,
+  "npl_latest": 9.94,
+  "npl_latest_period": "2026-Q1",
+  "npl_2024": 4.87,
+  "mpr_latest": 23.0,
+  "crr_latest": 45.0,
+  "cps_latest_trn": 83.93,
+  "cps_latest_period": "Sep 2026",
+  "cps_yoy_latest": 15.73,
+  "credit_govt_latest_trn": 39.4,
+  "npl_provision_gap": 17.72,
+  "health_score_2025": 48.5,
+  "health_score_2024": 55.5,
+  "health_score_2015_22_avg": 48.5
+}

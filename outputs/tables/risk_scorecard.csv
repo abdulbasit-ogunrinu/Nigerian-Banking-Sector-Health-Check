@@ -1,0 +1,7 @@
+indicator,latest,as_of,benchmark,benchmark_note,status,trend
+Capital adequacy ratio,13.146052,2026-Q2,10.0,CBN minimum 10%; 15% for international banks — currently below the 15% line,Pass,"Falling from 15.25% (2024) to 12.35% (2025), stabilising at ~13.2% in 2026"
+Liquidity ratio (liquid assets / short-term liabilities),65.432556,2026-Q2,30.0,CBN regulatory liquidity ratio minimum 30%,Pass,Rising sharply since 2024; banks are holding more liquid assets
+Non-performing loans ratio,9.94,2026-Q1,5.0,CBN prudential benchmark 5%,Breach,Up from 4.87% (Dec 2024) to 8.12% (Dec 2025) and 9.94% (Q1 2026)
+NPLs net of provisions / capital,17.72,2025-Q4,,No formal limit; a key capital-erosion gauge,Watch,Up from 4.91% (Dec 2024) to 17.72% (Dec 2025)
+Nominal credit to private sector growth,-2.804645328108124,2025-12,,No formal target; CBN has referenced double-digit growth,Watch,Fell from +49.8% (2023) to +24.8% (2024) and -2.8% (2025)
+Real credit to private sector growth,-20.98588974585753,2025-12,,Nominal growth deflated by headline CPI,Breach,Negative in four of the last five years; -21.0% in 2025

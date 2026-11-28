@@ -1,0 +1,10 @@
+event,indicator,t_minus_4q,event_quarter,t_plus_4q,change_event_vs_t4,change_after_vs_event,note
+"Feb 2024: MPR 22.75%, CRR 45%",CAR (%),14.14239,11.049866,15.646117,-3.092524000000001,4.5962510000000005,Nominal credit growth in 2024Q1 (+66%) is distorted by naira depreciation revaluing FX loans; real growth is used here.
+"Feb 2024: MPR 22.75%, CRR 45%",Liquidity (%),32.868533,41.589392,49.524216,8.720858999999997,7.934824000000006,Nominal credit growth in 2024Q1 (+66%) is distorted by naira depreciation revaluing FX loans; real growth is used here.
+"Feb 2024: MPR 22.75%, CRR 45%",Real credit growth (%),-5.38585552754256,24.633149927635056,-13.521650182810108,30.019005455177616,-38.154800110445166,Nominal credit growth in 2024Q1 (+66%) is distorted by naira depreciation revaluing FX loans; real growth is used here.
+"Sep 2024: MPR 27.25%, CRR 50%",CAR (%),12.902143,14.017861,11.65604,1.1157179999999993,-2.361820999999999,Credit growth decelerates through 2025 as tight policy and high T-bill yields crowd out lending.
+"Sep 2024: MPR 27.25%, CRR 50%",Liquidity (%),45.221543,53.223083,57.553972,8.001540000000006,4.330888999999999,Credit growth decelerates through 2025 as tight policy and high T-bill yields crowd out lending.
+"Sep 2024: MPR 27.25%, CRR 50%",Real credit growth (%),17.821945557457532,-4.356662766280151,-22.251101722731136,-22.178608323737684,-17.894438956450983,Credit growth decelerates through 2025 as tight policy and high T-bill yields crowd out lending.
+"Sep 2025: first cut, MPR 27.0%, CRR 45%",CAR (%),14.017861,11.65604,,-2.361820999999999,,Too early for a full four-quarter response; 2026 data are partial.
+"Sep 2025: first cut, MPR 27.0%, CRR 45%",Liquidity (%),53.223083,57.553972,,4.330888999999999,,Too early for a full four-quarter response; 2026 data are partial.
+"Sep 2025: first cut, MPR 27.0%, CRR 45%",Real credit growth (%),-4.356662766280151,-22.251101722731136,,-17.894438956450983,,Too early for a full four-quarter response; 2026 data are partial.
